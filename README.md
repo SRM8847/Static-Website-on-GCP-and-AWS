@@ -1,6 +1,6 @@
 ---
 
-# Static Website Hosting on GCP and AWS
+# Static Website Hosting on GCP
 
 This repository documents the step-by-step process of deploying a **static website** using **Google Cloud Platform (GCP)** and **Amazon Web Services (AWS)**.
 
@@ -178,5 +178,3 @@ Status flow:
 ---
 When it is `Active` you will be able to access your website
 
-
-## AWS part will be soon uploaded
